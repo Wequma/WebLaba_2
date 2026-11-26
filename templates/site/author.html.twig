@@ -1,0 +1,26 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ author.name }}{% endblock %}
+
+{% block body %}
+    <a class="back" href="{{ path('site_home') }}">← усі книги</a>
+    <h1>{{ author.name }} {% if author.lifeYears %}<small class="muted">({{ author.lifeYears }})</small>{% endif %}</h1>
+
+    {% if author.bio %}
+        <p class="description">{{ author.bio }}</p>
+    {% endif %}
+
+    <h2>Книги ({{ author.books|length }})</h2>
+    <ul class="cards">
+        {% for book in author.books %}
+            <li>
+                <a class="card" href="{{ path('site_book', {slug: book.slug}) }}">
+                    <strong>{{ book.title }}</strong>
+                    <span class="muted">{{ book.genre }} · {{ book.year }}</span>
+                </a>
+            </li>
+        {% else %}
+            <li class="empty">У бібліотеці поки немає книг цього автора.</li>
+        {% endfor %}
+    </ul>
+{% endblock %}

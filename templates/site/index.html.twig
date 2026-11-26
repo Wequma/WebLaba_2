@@ -1,0 +1,44 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Каталог книг{% endblock %}
+
+{% block body %}
+    <h1>Електронна бібліотека</h1>
+    <p class="lead">Українська класика: дані з SQLite через Doctrine.</p>
+
+    {# Пошук за назвою: звичайна GET-форма, параметр потрапляє в URL (?q=...) #}
+    <form class="search" method="get" action="{{ path('site_home') }}">
+        <input type="search" name="q" value="{{ q }}" placeholder="Пошук за назвою книги" autofocus>
+        <select name="author">
+            <option value="">Усі автори</option>
+            {% for a in authors %}
+                <option value="{{ a.slug }}" {{ a.slug == author ? 'selected' }}>{{ a.name }} ({{ a.books_count }})</option>
+            {% endfor %}
+        </select>
+        <button type="submit">Знайти</button>
+        {% if q or author %}<a class="reset" href="{{ path('site_home') }}">Скинути</a>{% endif %}
+    </form>
+
+    <p class="muted">Знайдено книг: {{ books|length }}</p>
+
+    <ul class="cards">
+        {% for book in books %}
+            <li>
+                <a class="card" href="{{ path('site_book', {slug: book.slug}) }}">
+                    <strong>{{ book.title }}</strong>
+                    <span>{{ book.author.name }}</span>
+                    <span class="muted">{{ book.genre }} · {{ book.year }}</span>
+                </a>
+            </li>
+        {% else %}
+            <li class="empty">За запитом «{{ q }}» нічого не знайдено 🤷</li>
+        {% endfor %}
+    </ul>
+
+    <h2>Автори</h2>
+    <ul class="inline">
+        {% for a in authors %}
+            <li><a href="{{ path('site_author', {slug: a.slug}) }}">{{ a.name }}</a> <span class="muted">({{ a.birthYear }}–{{ a.deathYear }})</span></li>
+        {% endfor %}
+    </ul>
+{% endblock %}

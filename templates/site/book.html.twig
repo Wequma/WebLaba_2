@@ -1,0 +1,29 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ book.title }}{% endblock %}
+
+{% block body %}
+    <a class="back" href="{{ path('site_home') }}">← усі книги</a>
+    <h1>{{ book.title }} <small class="muted">({{ book.year }})</small></h1>
+
+    <table class="details">
+        <tr><th>Автор</th><td><a href="{{ path('site_author', {slug: book.author.slug}) }}">{{ book.author.name }}</a></td></tr>
+        <tr><th>Жанр</th><td>{{ book.genre }}</td></tr>
+        <tr><th>Рік видання</th><td>{{ book.year }}</td></tr>
+        {% if book.pages %}<tr><th>Сторінок</th><td>≈ {{ book.pages }}</td></tr>{% endif %}
+    </table>
+
+    {% if book.description %}
+        <p class="description">{{ book.description }}</p>
+    {% endif %}
+
+    {% set others = book.author.books|filter(b => b.id != book.id) %}
+    {% if others is not empty %}
+        <h2>Інші книги автора</h2>
+        <ul class="inline">
+            {% for b in others %}
+                <li><a href="{{ path('site_book', {slug: b.slug}) }}">{{ b.title }}</a> <span class="muted">({{ b.year }})</span></li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+{% endblock %}
