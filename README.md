@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # 📚 Електронна бібліотека
 
@@ -94,8 +94,8 @@ scoop install php composer symfony-cli python git
 ### Швидкий запуск одним скриптом
 
 ```powershell
-git clone <посилання-на-цей-репозиторій>
-cd <тека-проєкту>
+git clone https://github.com/Wequma/WebLaba_2.git
+cd WebLaba_2
 powershell -ExecutionPolicy Bypass -File run_local.ps1
 ```
 
