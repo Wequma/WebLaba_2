@@ -1,0 +1,4 @@
+# Маршрути адмінки (/admin/game, /admin/genre, ...) генерує сам EasyAdmin.
+easyadmin:
+    resource: .
+    type: easyadmin.routes

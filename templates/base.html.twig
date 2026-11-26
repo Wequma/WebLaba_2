@@ -12,7 +12,9 @@
             <a class="brand" href="{{ path('site_home') }}">📚 Електронна бібліотека</a>
             <nav>
                 <a href="{{ path('api_books') }}">JSON API</a>
-                {% if app.user %}
+                {# is_granted лише ховає посилання; захищає адмінку сервер (access_control) #}
+                {% if is_granted('ROLE_ADMIN') %}
+                    <a href="{{ path('admin') }}">Адмінка</a>
                     <a href="{{ path('app_logout') }}">Вийти</a>
                 {% else %}
                     <a href="{{ path('app_login') }}">Вхід</a>
