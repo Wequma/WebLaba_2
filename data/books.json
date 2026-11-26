@@ -1,0 +1,163 @@
+{
+    "authors": [
+        {
+            "name": "Тарас Шевченко",
+            "slug": "taras-shevchenko",
+            "birth_year": 1814,
+            "death_year": 1861,
+            "bio": "Поет, прозаїк і художник, центральна постать української літератури XIX століття. Його збірка «Кобзар» стала символом національного відродження."
+        },
+        {
+            "name": "Іван Франко",
+            "slug": "ivan-franko",
+            "birth_year": 1856,
+            "death_year": 1916,
+            "bio": "Письменник, поет, перекладач, учений і громадський діяч. Автор понад п'яти тисяч творів різних жанрів."
+        },
+        {
+            "name": "Леся Українка",
+            "slug": "lesia-ukrainka",
+            "birth_year": 1871,
+            "death_year": 1913,
+            "bio": "Поетеса, драматургиня і перекладачка. Писала лірику, поеми й драми на світові сюжети."
+        },
+        {
+            "name": "Михайло Коцюбинський",
+            "slug": "mykhailo-kotsiubynskyi",
+            "birth_year": 1864,
+            "death_year": 1913,
+            "bio": "Прозаїк, майстер психологічної новели та імпресіонізму в українській літературі."
+        },
+        {
+            "name": "Іван Нечуй-Левицький",
+            "slug": "ivan-nechui-levytskyi",
+            "birth_year": 1838,
+            "death_year": 1918,
+            "bio": "Прозаїк-реаліст, автор повістей і романів про життя українського села та інтелігенції."
+        },
+        {
+            "name": "Ольга Кобилянська",
+            "slug": "olha-kobylianska",
+            "birth_year": 1863,
+            "death_year": 1942,
+            "bio": "Письменниця-модерністка з Буковини, авторка повістей про долю жінки й селянства."
+        },
+        {
+            "name": "Іван Котляревський",
+            "slug": "ivan-kotliarevskyi",
+            "birth_year": 1769,
+            "death_year": 1838,
+            "bio": "Поет і драматург, з чиєї «Енеїди» починається нова українська література."
+        }
+    ],
+    "books": [
+        {
+            "title": "Кобзар",
+            "slug": "kobzar",
+            "author": "taras-shevchenko",
+            "year": 1840,
+            "genre": "Поезія",
+            "pages": 114,
+            "description": "Перша збірка поезій Тараса Шевченка, видана в Санкт-Петербурзі."
+        },
+        {
+            "title": "Гайдамаки",
+            "slug": "haidamaky",
+            "author": "taras-shevchenko",
+            "year": 1841,
+            "genre": "Поема",
+            "pages": 120,
+            "description": "Історико-героїчна поема про Коліївщину 1768 року."
+        },
+        {
+            "title": "Захар Беркут",
+            "slug": "zakhar-berkut",
+            "author": "ivan-franko",
+            "year": 1883,
+            "genre": "Повість",
+            "pages": 200,
+            "description": "Історична повість про боротьбу карпатської громади з монголо-татарами у XIII столітті."
+        },
+        {
+            "title": "Перехресні стежки",
+            "slug": "perekhresni-stezhky",
+            "author": "ivan-franko",
+            "year": 1900,
+            "genre": "Роман",
+            "pages": 400,
+            "description": "Соціально-психологічний роман про адвоката Євгенія Рафаловича в галицькому містечку."
+        },
+        {
+            "title": "Лісова пісня",
+            "slug": "lisova-pisnia",
+            "author": "lesia-ukrainka",
+            "year": 1912,
+            "genre": "Драма-феєрія",
+            "pages": 120,
+            "description": "Драма про мавку Лісову і хлопця Лукаша, про кохання і зраду мрії."
+        },
+        {
+            "title": "Тіні забутих предків",
+            "slug": "tini-zabutykh-predkiv",
+            "author": "mykhailo-kotsiubynskyi",
+            "year": 1912,
+            "genre": "Повість",
+            "pages": 100,
+            "description": "Повість про кохання Івана й Марічки на тлі гуцульських звичаїв і міфології."
+        },
+        {
+            "title": "Intermezzo",
+            "slug": "intermezzo",
+            "author": "mykhailo-kotsiubynskyi",
+            "year": 1909,
+            "genre": "Новела",
+            "pages": 30,
+            "description": "Імпресіоністична новела про втомленого митця, який відновлює сили серед природи."
+        },
+        {
+            "title": "Кайдашева сім'я",
+            "slug": "kaidasheva-simia",
+            "author": "ivan-nechui-levytskyi",
+            "year": 1879,
+            "genre": "Повість",
+            "pages": 180,
+            "description": "Гумористична повість про сварки в селянській родині Кайдашів."
+        },
+        {
+            "title": "Земля",
+            "slug": "zemlia",
+            "author": "olha-kobylianska",
+            "year": 1902,
+            "genre": "Повість",
+            "pages": 250,
+            "description": "Повість про трагедію селянської родини, яку знищує жага землі."
+        },
+        {
+            "title": "Енеїда",
+            "slug": "eneida",
+            "author": "ivan-kotliarevskyi",
+            "year": 1798,
+            "genre": "Поема",
+            "pages": 300,
+            "description": "Бурлескно-травестійна поема, перший друкований твір нової української літератури."
+        },
+        {
+            "title": "Наталка Полтавка",
+            "slug": "natalka-poltavka",
+            "author": "ivan-kotliarevskyi",
+            "year": 1838,
+            "genre": "П'єса",
+            "pages": 60,
+            "description": "Музична п'єса про вірне кохання полтавської дівчини Наталки."
+        },
+        {
+            "title": "Мойсей",
+            "slug": "moisei",
+            "author": "ivan-franko",
+            "year": 1905,
+            "genre": "Поема",
+            "pages": 80,
+            "description": "Філософська поема про пророка, що веде народ до обітованої землі."
+        }
+    ]
+}
