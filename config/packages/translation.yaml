@@ -1,0 +1,7 @@
+framework:
+    # Інтерфейс українською: повідомлення входу (домен security) і EasyAdmin
+    default_locale: uk
+    translator:
+        default_path: '%kernel.project_dir%/translations'
+        fallbacks:
+            - en

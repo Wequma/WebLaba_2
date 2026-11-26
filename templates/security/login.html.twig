@@ -1,0 +1,24 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Вхід{% endblock %}
+
+{% block body %}
+    <form method="post" class="login">
+        <h1>Вхід в адмінку</h1>
+
+        {% if error %}
+            <div class="alert">{{ error.messageKey|trans(error.messageData, 'security') }}</div>
+        {% endif %}
+
+        <label for="username">Email</label>
+        <input type="email" value="{{ last_username }}" name="_username" id="username" autocomplete="email" required autofocus>
+
+        <label for="password">Пароль</label>
+        <input type="password" name="_password" id="password" autocomplete="current-password" required>
+
+        {# CSRF-токен: захищає форму від підробленого запиту з чужого сайту #}
+        <input type="hidden" name="_csrf_token" value="{{ csrf_token('authenticate') }}">
+
+        <button type="submit">Увійти</button>
+    </form>
+{% endblock %}
