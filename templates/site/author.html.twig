@@ -23,4 +23,6 @@
             <li class="empty">У бібліотеці поки немає книг цього автора.</li>
         {% endfor %}
     </ul>
+
+    <p class="muted">JSON автора: <a href="{{ path('api_author', {id: author.id}) }}">/api/authors/{{ author.id }}</a></p>
 {% endblock %}

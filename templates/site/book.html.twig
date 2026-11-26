@@ -26,4 +26,6 @@
             {% endfor %}
         </ul>
     {% endif %}
+
+    <p class="muted">JSON цієї книги: <a href="{{ path('api_book', {id: book.id}) }}">/api/books/{{ book.id }}</a></p>
 {% endblock %}

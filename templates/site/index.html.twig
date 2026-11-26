@@ -4,7 +4,7 @@
 
 {% block body %}
     <h1>Електронна бібліотека</h1>
-    <p class="lead">Українська класика: дані з SQLite через Doctrine.</p>
+    <p class="lead">Українська класика: дані з SQLite через Doctrine. Ті самі, що віддає <code>/api/books</code> у JSON.</p>
 
     {# Пошук за назвою: звичайна GET-форма, параметр потрапляє в URL (?q=...) #}
     <form class="search" method="get" action="{{ path('site_home') }}">
