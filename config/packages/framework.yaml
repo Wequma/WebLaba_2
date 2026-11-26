@@ -1,0 +1,12 @@
+framework:
+    secret: '%env(APP_SECRET)%'
+    # Сесії потрібні для входу в адмінку: у cookie лише PHPSESSID, сам стан входу — на сервері.
+    session: true
+    # CSRF-токени у формах (вхід і форми EasyAdmin) зберігаються в сесії.
+    csrf_protection: true
+
+when@test:
+    framework:
+        test: true
+        session:
+            storage_factory_id: session.storage.factory.mock_file

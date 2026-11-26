@@ -1,0 +1,14 @@
+# Усе з src/ автоматично стає сервісом (autowiring, лекція 6).
+parameters:
+
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    App\:
+        resource: '../src/'
+        exclude:
+            - '../src/DependencyInjection/'
+            - '../src/Entity/'
+            - '../src/Kernel.php'

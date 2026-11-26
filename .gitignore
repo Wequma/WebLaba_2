@@ -1,0 +1,19 @@
+###> symfony/framework-bundle ###
+/.env.local
+/.env.local.php
+/.env.*.local
+/config/secrets/prod/prod.decrypt.private.php
+/public/bundles/
+/config/reference.php
+/var/
+/vendor/
+###< symfony/framework-bundle ###
+
+# Python
+__pycache__/
+.venv/
+
+# IDE / macOS
+.idea/
+.vscode/
+.DS_Store

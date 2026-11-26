@@ -1,0 +1,6 @@
+# Маршрути беремо з атрибутів #[Route] у контролерах.
+controllers:
+    resource:
+        path: ../src/Controller/
+        namespace: App\Controller
+    type: attribute
